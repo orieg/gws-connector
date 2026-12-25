@@ -23,7 +23,7 @@ jobs:
           fetch-depth: 0 # merge base must be reachable
 
       - name: Run discipline
-        uses: orieg/discipline@410daf24d6bedc10b5ef8137de6ccb2dace767b4 # v0.14.4
+        uses: orieg/discipline@d1992158fa98373bcbd1575d42be6e599dab75f6 # v0.33.1
         with:
           # Judge the change with the base branch's discipline.toml, so a PR
           # cannot loosen the policy that gates it.
